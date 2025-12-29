@@ -36,13 +36,13 @@ class SignUpFragment : Fragment (R.layout.signup_fragment) {
 
         }
         requireActivity().onBackPressedDispatcher.addCallback(this) {
-            activity?.debugging("Click to on board")
+            debugging("Click to on board")
             findNavController().popBackStack(R.id.screen_onboard,false)
         }
 
         val btn_sign_up: Button = binding.btnSignUp2
         btn_sign_up.setOnClickListener {
-            activity?.debugging("Click to final")
+            debugging("Click to final")
             var loginToAdd  = ""
             var passwordToAdd  =""
             var emailToAdd  =""
@@ -72,8 +72,26 @@ class SignUpFragment : Fragment (R.layout.signup_fragment) {
             return@setOnClickListener
         }
     }
+    override fun onPause() {
+        super.onPause()
+        debugging("SignUpFragment - onPause")
+
+    }
+
+    override fun onResume() {
+        super.onResume()
+        debugging("SignUpFragment - onResume")
+
+    }
+    override fun onStart() {
+        super.onStart()
+        debugging("SignUpFragment - onStart")
+
+    }
     override fun onDestroyView() {
         super.onDestroyView()
+        debugging("SignUpFragment - onDestroy")
+
         _binding = null
     }
 

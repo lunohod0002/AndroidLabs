@@ -40,9 +40,9 @@ class HomeFragment : Fragment (R.layout.home_fragment) {
 
         _binding = HomeFragmentBinding.bind(view)
         _retrofitService = RetrofitService()
-
+        debugging("Home Fragment - onViewCreated")
         requireActivity().onBackPressedDispatcher.addCallback(this) {
-            activity?.debugging("Click to on board")
+            debugging("Click to on board")
             findNavController().popBackStack(R.id.screen_onboard,false)
         }
         checkData()
@@ -94,11 +94,11 @@ class HomeFragment : Fragment (R.layout.home_fragment) {
                             }
                         } else {
                             (activity as SingleActivity).showToast("Пустой ответ от сервера")
-                            activity?.debugging("Пустой ответ от сервера")
+                            debugging("Пустой ответ от сервера")
                         }
                     }
                 } catch (exception: Exception) {
-                    activity?.debugging("Ошибка запроса к серверу")
+                    debugging("Ошибка запроса к серверу")
 
                     (activity as SingleActivity).showToast("Ошибка запроса к серверу")
                 }
@@ -125,11 +125,11 @@ class HomeFragment : Fragment (R.layout.home_fragment) {
                             }
                         } else {
                             (activity as SingleActivity).showToast("Пустой ответ от сервера")
-                            activity?.debugging("Пустой ответ от сервера")
+                            debugging("Пустой ответ от сервера")
                         }
                     }
                 } catch (exception: Exception) {
-                    activity?.debugging("Ошибка запроса к серверу")
+                    debugging("Ошибка запроса к серверу")
 
                     (activity as SingleActivity).showToast("Ошибка запроса к серверу")
                 }
@@ -188,14 +188,14 @@ class HomeFragment : Fragment (R.layout.home_fragment) {
                     } else {
                         (activity as SingleActivity).showToast("Пустой ответ от сервера")
 
-                        activity?.debugging("Пустой ответ от сервера")
+                        debugging("Пустой ответ от сервера")
                         binding.userList.adapter = ApiResponseAdapter(emptyList())
                     }
                 }
             } catch (exception: Exception) {
-                activity?.debugging(exception.toString())
+                debugging(exception.toString())
 
-                activity?.debugging("Ошибка запроса к серверу")
+                debugging("Ошибка запроса к серверу")
 
                 (activity as SingleActivity).showToast("Ошибка запроса к серверу")
                 binding.userList.adapter = ApiResponseAdapter(emptyList())
@@ -227,6 +227,8 @@ class HomeFragment : Fragment (R.layout.home_fragment) {
 
     override fun onDestroyView() {
         super.onDestroyView()
+        debugging("Home Fragment - onDestroy")
+
         _binding = null
     }
 

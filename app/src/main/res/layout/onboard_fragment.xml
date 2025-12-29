@@ -13,17 +13,17 @@
         android:layout_height="match_parent"
         android:scaleType="centerCrop"
         app:srcCompat="@drawable/background"
-        tools:layout_editor_absoluteX="0dp"
-        tools:layout_editor_absoluteY="0dp" />
+        tools:layout_editor_absoluteX="-39dp"
+        tools:layout_editor_absoluteY="-217dp" />
 
-    <TextView
+    <com.google.android.material.textview.MaterialTextView
         android:id="@+id/textView"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:fontFamily="sans-serif-condensed-medium"
-        android:text="Анонимный чат"
+        android:text="Игра престолов"
 
-        android:textColor="@color/black"
+        android:textColor="@color/white"
         android:textSize="20sp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
@@ -31,26 +31,27 @@
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintVertical_bias="0.292" />
 
-    <TextView
+    <com.google.android.material.textview.MaterialTextView
         android:id="@+id/textView2"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="40dp"
         android:fontFamily="sans-serif-condensed-medium"
 
-        android:text="Приложение для общения в секретных чатах"
-        android:textColor="@color/black"
+        android:text="Приложение для фанатов сериала"
+        android:textColor="@color/white"
         android:textSize="20sp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/textView" />
 
-    <Button
+    <com.google.android.material.button.MaterialButton
         android:id="@+id/btn_sign_in"
         android:layout_width="188dp"
         android:layout_height="49dp"
         android:layout_marginBottom="192dp"
-        android:background="@drawable/btn"
+        style="@style/Button.Blue"
+
         android:text="Войти"
         android:textColor="@color/white"
         app:layout_constraintBottom_toBottomOf="parent"
@@ -59,13 +60,13 @@
         app:layout_constraintStart_toStartOf="parent"
         tools:ignore="MissingConstraints" />
 
-    <Button
+    <com.google.android.material.button.MaterialButton
         android:id="@+id/btn_sign_up"
         android:layout_width="190dp"
         android:layout_height="48dp"
         android:layout_marginTop="11dp"
         android:layout_marginBottom="48dp"
-        android:background="@drawable/btn"
+        style="@style/Button.Blue"
         android:text="Зарегестрироваться"
         android:textColor="@color/white"
         app:layout_constraintBottom_toBottomOf="parent"
@@ -75,12 +76,12 @@
         app:layout_constraintTop_toBottomOf="@+id/btn_sign_in"
         app:layout_constraintVertical_bias="0.129" />
 
-    <Button
+    <com.google.android.material.button.MaterialButton
         android:id="@+id/btn_settings"
         android:layout_width="190dp"
         android:layout_height="48dp"
         android:layout_marginBottom="44dp"
-        android:background="@drawable/btn"
+        style="@style/Button.Blue"
         android:text="Настройки"
         android:textColor="@color/white"
         app:layout_constraintBottom_toBottomOf="parent"

@@ -5,7 +5,7 @@ import javax.naming.Context
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
-    id("androidx.navigation.safeargs.kotlin") // add safe args in navigation with navGraph
+    id("androidx.navigation.safeargs.kotlin")
     id("org.jetbrains.kotlin.plugin.serialization")
     id("com.google.devtools.ksp")
 
@@ -49,6 +49,8 @@ android {
 }
 dependencies {
     // kotlin
+    implementation("com.google.android.material:material:1.11.0")
+// or latest stable version
     implementation(libs.androidx.core.ktx)
     implementation(libs.retrofit2.kotlinx.serialization.converter)
     implementation("com.squareup.retrofit2:converter-gson:2.3.0")    // material design
@@ -69,13 +71,11 @@ dependencies {
 
     // // to use fragments
     implementation(libs.androidx.fragment)
-    implementation("androidx.navigation:navigation-fragment:")
 
-    // to use navGraph
-    implementation(libs.androidx.navigation.fragment)
-    implementation(libs.androidx.navigation.ui)
     implementation(libs.androidx.navigation.fragment.ktx)
     implementation(libs.androidx.navigation.ui.ktx)
+
+
     val room_version = "2.5.0"
     implementation("androidx.room:room-ktx:${room_version}")
     implementation("androidx.room:room-runtime:$room_version")

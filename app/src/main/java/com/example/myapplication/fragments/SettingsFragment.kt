@@ -49,7 +49,7 @@ class SettingsFragment : Fragment(R.layout.settings_fragment) {
     @SuppressLint("NewApi")
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        activity?.debugging("onViewCreated")
+        debugging("onViewCreated")
         _binding = SettingsFragmentBinding.bind(view)
 
         readFromExternalStorage()
@@ -142,7 +142,7 @@ class SettingsFragment : Fragment(R.layout.settings_fragment) {
         }
 
         requireActivity().onBackPressedDispatcher.addCallback(this) {
-            activity?.debugging("Click to on board")
+            debugging("Click to on board")
             findNavController().popBackStack(R.id.screen_onboard, false)
         }
     }

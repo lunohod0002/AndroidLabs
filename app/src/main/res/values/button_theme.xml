@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <style name="Button.Blue" parent="@android:style/Widget.Button">
-        <item name="background">@color/bluerPrimary</item>
-        <item name="color">@android:color/background_dark</item>
-
-    </style>
-</resources>

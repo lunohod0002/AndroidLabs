@@ -46,7 +46,7 @@ class SignInFragment : Fragment (R.layout.signing_fragment) {
     @SuppressLint("NewApi")
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        activity?.debugging("onViewCreated")
+        debugging("SignInFragment onViewCreated")
         _binding = SigningFragmentBinding.bind(view)
 
 
@@ -56,7 +56,7 @@ class SignInFragment : Fragment (R.layout.signing_fragment) {
         val sign_up_text: TextView = binding.signUpText
 
         requireActivity().onBackPressedDispatcher.addCallback(this) {
-            activity?.debugging("Click to on board")
+            debugging("Click to on board")
             findNavController().popBackStack(R.id.screen_onboard, false)
         }
         sign_up_text.setOnClickListener {
@@ -107,7 +107,7 @@ class SignInFragment : Fragment (R.layout.signing_fragment) {
 //
 //                    }
             val action = SignInFragmentDirections.actionScreenLoginToScreenHome(
-       //      ACCOUNT = args.ACCOUNT!!
+             ACCOUNT = args.ACCOUNT!!
             )
             findNavController().navigate(action)
 
@@ -139,6 +139,22 @@ class SignInFragment : Fragment (R.layout.signing_fragment) {
     override fun onDestroyView() {
         super.onDestroyView()
         _binding = null
+    }
+    override fun onPause() {
+        super.onPause()
+        debugging("SignInFragment - onPause")
+
+    }
+
+    override fun onResume() {
+        super.onResume()
+        debugging("SignInFragment - onResume")
+
+    }
+    override fun onStart() {
+        super.onStart()
+        debugging("SignInFragment - onStart")
+
     }
 
 }

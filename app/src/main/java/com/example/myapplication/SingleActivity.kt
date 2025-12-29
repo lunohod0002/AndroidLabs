@@ -28,6 +28,7 @@ class SingleActivity : AppCompatActivity (R.layout.activity) {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        debugging("SingleActivity - onStart")
 
         enableEdgeToEdge()  // reed https://developer.android.com/develop/ui/views/layout/edge-to-edge
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.nav_host_fragment)) { v, insets ->
@@ -36,9 +37,7 @@ class SingleActivity : AppCompatActivity (R.layout.activity) {
             insets
         }
     }
-
-
-
+    
     fun showSnackBar (message : String ){
         Snackbar.make(findViewById(R.id.nav_host_fragment), message, Snackbar.LENGTH_LONG).show()
     }

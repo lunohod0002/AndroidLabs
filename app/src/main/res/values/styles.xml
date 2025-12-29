@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Button.Blue" parent="Widget.Material3.Button">
+        <!-- Фон кнопки: ИСПОЛЬЗУЙТЕ backgroundTint, а не background -->
+        <item name="backgroundTint">#8F1A1A</item>
+        <!-- Цвет текста -->
+        <item name="android:textColor">@color/white</item>
+        <!-- Опционально: закругление -->
+        <item name="cornerRadius">10dp</item>
+    </style>
+
+</resources>

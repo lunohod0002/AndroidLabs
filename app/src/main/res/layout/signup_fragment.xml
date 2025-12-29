@@ -22,14 +22,15 @@
 
 
 
-    <TextView
+    <com.google.android.material.textview.MaterialTextView
         android:id="@+id/email_input_text14"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:fontFamily="sans-serif-condensed-medium"
         android:text="Введите пароль"
-        android:textColor="@color/black"
 
+        android:textColor="@color/white"
+        android:textColorHint="@color/white"
         android:textSize="20sp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
@@ -38,13 +39,14 @@
         app:layout_constraintTop_toBottomOf="@id/email_input_text"
         app:layout_constraintVertical_bias="0.145" />
 
-    <TextView
+    <com.google.android.material.textview.MaterialTextView
         android:id="@+id/email_input_text4"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:fontFamily="sans-serif-condensed-medium"
         android:text="Введите пароль"
-        android:textColor="@color/black"
+        android:textColor="@color/white"
+        android:textColorHint="@color/white"
 
         android:textSize="20sp"
         app:layout_constraintBottom_toBottomOf="parent"
@@ -54,13 +56,14 @@
         app:layout_constraintTop_toBottomOf="@id/email_input_text"
         app:layout_constraintVertical_bias="0.145" />
 
-    <TextView
+    <com.google.android.material.textview.MaterialTextView
         android:id="@+id/email_input_text"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:fontFamily="sans-serif-condensed-medium"
         android:text="Введите email"
-        android:textColor="@color/black"
+        android:textColor="@color/white"
+        android:textColorHint="@color/white"
         android:textSize="20sp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
@@ -69,14 +72,16 @@
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintVertical_bias="0.095" />
 
-    <Button
+    <com.google.android.material.button.MaterialButton
         android:id="@+id/btn_sign_up_2"
         android:layout_width="211dp"
         android:layout_height="48dp"
         android:layout_marginBottom="16dp"
-        android:background="@drawable/btn"
+        style="@style/Button.Blue"
+
         android:text="Зарегестрировться"
         android:textColor="@color/white"
+        android:textColorHint="@color/white"
         app:layout_constraintBottom_toTopOf="@id/sign_in_text"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.445"
@@ -89,6 +94,8 @@
         android:layout_marginTop="24dp"
         android:ems="10"
         android:hint="Введите пароль"
+        android:textColor="@color/white"
+        android:textColorHint="@color/white"
         android:inputType="textPassword"
         android:minHeight="48dp"
         app:layout_constraintEnd_toEndOf="parent"
@@ -102,6 +109,8 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="14dp"
         android:ems="10"
+        android:textColor="@color/white"
+        android:textColorHint="@color/white"
         android:hint="Введите логин"
         android:inputType="textPassword"
         android:minHeight="48dp"
@@ -110,13 +119,14 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/email_input_text15" />
 
-    <TextView
+    <com.google.android.material.textview.MaterialTextView
         android:id="@+id/email_input_text15"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:fontFamily="sans-serif-condensed-medium"
         android:text="Введите логин"
-        android:textColor="@color/black"
+        android:textColor="@color/white"
+        android:textColorHint="@color/white"
 
         android:textSize="20sp"
         app:layout_constraintBottom_toBottomOf="parent"
@@ -133,6 +143,8 @@
         android:layout_marginTop="20dp"
         android:ems="10"
         android:hint="Введите email"
+        android:textColor="@color/white"
+        android:textColorHint="@color/white"
         android:inputType="textEmailAddress"
         android:minHeight="48dp"
         app:layout_constraintEnd_toEndOf="parent"
@@ -140,7 +152,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/email_input_text" />
 
-    <TextView
+    <com.google.android.material.textview.MaterialTextView
         android:id="@+id/sign_in_text"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -149,8 +161,9 @@
         android:gravity="center"
         android:maxWidth="200sp"
         android:singleLine="false"
+        android:textColor="@color/white"
+        android:textColorHint="@color/white"
         android:text="Уже есть аккаунт? Войти"
-        android:textColor="@color/black"
         android:textSize="20sp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"

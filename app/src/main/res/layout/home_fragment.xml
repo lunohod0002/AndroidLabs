@@ -15,7 +15,7 @@
 
         tools:listitem="@layout/list_item" />
 
-    <Button
+    <com.google.android.material.button.MaterialButton
         android:id="@+id/btn_delete_data"
         android:layout_width="match_parent"
         android:layout_height="54dp"
@@ -23,15 +23,17 @@
         android:layout_marginStart="20dp"
         android:layout_marginEnd="20dp"
         android:layout_marginBottom="0dp"
-        android:background="@drawable/btn"
+        style="@style/Button.Blue"
+
         android:text="Удалить данные"
         android:textColor="@color/white" />
 
-    <Button
+    <com.google.android.material.button.MaterialButton
         android:id="@+id/btn_update_data"
         android:layout_width="match_parent"
         android:layout_height="54dp"
-        android:background="@drawable/btn"
+        style="@style/Button.Blue"
+
         android:textColor="@color/white"
         android:layout_marginVertical="10dp"
         android:layout_above="@id/btn_download_data"
@@ -39,11 +41,12 @@
         android:layout_marginEnd="20dp"
         android:text="Обновить данные" />
 
-    <Button
+    <com.google.android.material.button.MaterialButton
         android:id="@+id/btn_download_data"
         android:layout_width="match_parent"
         android:layout_height="54dp"
-        android:background="@drawable/btn"
+        style="@style/Button.Blue"
+
         android:textColor="@color/white"
         android:layout_alignParentBottom="true"
         android:layout_marginStart="20dp"

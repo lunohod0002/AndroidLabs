@@ -25,6 +25,7 @@ class OnBoardFragment : Fragment (R.layout.onboard_fragment) {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         _binding = OnboardFragmentBinding.bind(view)
+        debugging("OnBoardFragment - onViewCreated")
 
 
         binding.btnSignIn.setOnClickListener {
@@ -40,6 +41,22 @@ class OnBoardFragment : Fragment (R.layout.onboard_fragment) {
             findNavController().navigate(R.id.action_screen_onboard_to_settingsFragment)
 
         }
+
+    }
+    override fun onPause() {
+        super.onPause()
+        debugging("OnBoardFragment - onPause")
+
+    }
+
+    override fun onResume() {
+        super.onResume()
+        debugging("OnBoardFragment - onResume")
+
+    }
+    override fun onStart() {
+        super.onStart()
+        debugging("OnBoardFragment - onStart")
 
     }
     override fun onDestroyView() {
